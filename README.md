@@ -1,5 +1,11 @@
 # 🛡️ Network Intrusion Detection System (NIDS) using Machine Learning
 
+
+
+https://github.com/user-attachments/assets/caa4c380-82b2-4062-adea-0413a30e3565
+
+
+
 ## Project Overview
 
 A Python-based network security system that captures live traffic, extracts flow-level features, and runs dual-model anomaly detection in real time. The system combines an unsupervised Isolation Forest with a supervised Random Forest classifier, surfacing results through a Flask monitoring dashboard.
